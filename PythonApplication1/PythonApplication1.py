@@ -6,23 +6,23 @@ try:
         print("See rida on ka if-i sees")
     print("See rida on ka if-i sees")
 except ValueError:
-    print("Palun sisesta kehtiv t‰isarv")
+    print("Palun sisesta kehtiv t√§isarv")
 
 # if else lause
 
 try:
     x = int(input("C"))
     if x == 1:
-        print("’ige")
+        print("√ïige")
     else:
         print ("vale")
 except ValueError:
-        print ("Palun sisesta kehtiv t‰isarv.")
+        print ("Palun sisesta kehtiv t√§isarv.")
 
 # Tingimused
-vastus = input("Kas soovid j‰tkata? (Jah/ei) ")
+vastus = input("Kas soovid j√§tkata? (Jah/ei) ")
 if vastus.lower() == "Jah":
-    print("J‰tkame")
+    print("J√§tkame")
 else:
     print("Head aega!")
 
@@ -30,13 +30,13 @@ else:
 try:
     x = int(input("Sisesta arv -5 kuni 5: "))
     if x < -5:
-        print("V‰he")
+        print("V√§he")
     elif -5 <= x <= 5:
         print("OK")
     else:
         print("Palju")
 except ValueError:
-        print ("Palun sisesta kehtiv t‰isarv.")
+        print ("Palun sisesta kehtiv t√§isarv.")
 
 
 try:
@@ -49,4 +49,4 @@ try:
         hind=summa
         print("Hind", hind)
 except ValueError:
-        print ("Palun sisesta t‰isarv.")
+        print ("Palun sisesta t√§isarv.")
