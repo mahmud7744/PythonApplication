@@ -80,3 +80,42 @@ try:
 except ValueError:
     print("Palun sisesta temperatuur numbrina") 
 
+
+try:
+    esimene_külg = float(input("Sisesta esimene külg: "))
+    teine_külg = float(input("Sisesta teine külg: "))
+    kolmas_külg = float(input("Sisesta kolmas külg: "))
+    neljas_külg = float(input("Sisesta neljas külg: "))
+    if esimene_külg>0 and teine_külg>0 and kolmas_külg>0 and neljas_külg>0:
+        if esimene_külg == teine_külg == kolmas_külg == neljas_külg:
+            print("Tegemist on ruuduga")
+        else:
+            print("Nelinurga küljed")
+    else:
+        print("Viga: küljed peavad olema positiivsed")
+except ValueError:
+    print("Viga: on vaja ujukomaarv")
+
+
+try:
+    arv1= float(input("Sisesta esimene arv: "))
+    arv2 = float(input("Sisesta teine arv: "))
+    tehe = input("Vali tehe (+, -, *, /): ")
+    if tehe == "+":
+        print("tulemus", arv1+arv2)
+    elif tehe == "-":
+        print("tulemus", arv1-arv2)
+    elif tehe == "*":
+        print("tulemus", arv1*arv2)
+    elif tehe == "/":
+        if arv2 == 0:
+            print("Nulliga ei saa jagada")
+        else:
+             print("tulemus", arv1/arv2)
+    else:
+        print("Palun sisetsa õige tehtemärk")
+
+except ValueError:
+    print("Viga: oli vaja sisestada arvud")
+
+
